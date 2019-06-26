@@ -33,5 +33,6 @@
 | `name`            | integer   | not null, indexed, foreign key |             
 | `duration`        | datetime  | not null                       |
 | `description`     | text      | not null                       |
+| `created at`      | datetime  | not null                       |
 | `updated_at`      | datetime  | not null                       |
 
