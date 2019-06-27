@@ -8,8 +8,8 @@
     },
     2: {
       id: 2,
-      username: "greentambourines",
-      band_name: "The Green Tambourines"
+      username: "redux",
+      band_name: "Re: Ducks"
     }
   }
   albums: {
