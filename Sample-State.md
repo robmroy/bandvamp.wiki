@@ -17,17 +17,20 @@
         1: {
           id: 1,
           bandId: 1,
-          name: "Out of Our Heads"
+          name: "Out of Our Heads",
+          imageUrl: "./img/albums/album_1.jpg"
         }
         2: {
           id: 2,
           bandId: 1,
-          name: "Let It Bleed"
+          name: "Let It Bleed",
+          imageUrl: "./img/albums/album_2.jpg"
         },
         3: {
           id: 3,
           bandId: 2,
-          name: "Unflappable"
+          name: "Unflappable",
+          imageUrl: "./img/albums/album_3.jpg"
         }
       }
     songs: {
