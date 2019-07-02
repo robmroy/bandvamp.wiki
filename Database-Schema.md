@@ -22,8 +22,8 @@
 | column name          | data type | details                        |
 |:---------------------|:---------:|:-------------------------------|
 | `id`                 | integer   | not null, primary key          |
-| `band_id`            | string    | not null, indexed              |
-| `name`               | integer   | not null, indexed, foreign key |
+| `band_id`            | integer   | not null, indexed              |
+| `name`               | string    | not null, indexed, foreign key |
 | `description`        | text      | not null                       |
 | `created_at`         | datetime  | not null                       |
 | `updated_at`         | datetime  | not null                       |
@@ -36,7 +36,7 @@
 |:------------------|:---------:|:-------------------------------|
 | `id`              | integer   | not null, primary key          |
 | `album_id`        | integer   | not null, indexed, foreign key |
-| `name`            | integer   | not null, indexed, foreign key |             
+| `name`            | string    | not null, indexed, foreign key |             
 | `duration`        | datetime  | not null                       |
 | `description`     | text      | not null                       |
 | `created at`      | datetime  | not null                       |
