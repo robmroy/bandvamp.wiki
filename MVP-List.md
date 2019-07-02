@@ -26,3 +26,5 @@ Bandvamp, a Bandcamp clone, is a music application that allows allows users to u
 ### 6. Upload/Download Songs (07/10/2019, 1 day)
 + user can upload songs and albums when logged in
 + user can add/edit descriptions of albums
+
+### 7. Production README (07/11/2019, 0.5 days)
