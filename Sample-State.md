@@ -1,50 +1,58 @@
 ```js
-{
-  users: {
-    1: {
-      id: 1,
-      username: "the_stones",
-      band_name: "The Rolling Stones",
+  {
+    entities: {
+      users: {
+        1: {
+          id: 1,
+          username: "the_stones",
+          bandName: "The Rolling Stones",
+        },
+        2: {
+          id: 2,
+          username: "redux",
+          bandName: "Re: Ducks"
+        }
+      }
+      albums: {
+        1: {
+          id: 1,
+          bandId: 1,
+          name: "Out of Our Heads"
+        }
+        2: {
+          id: 2,
+          bandId: 1,
+          name: "Let It Bleed"
+        },
+        3: {
+          id: 3,
+          bandId: 2,
+          name: "Unflappable"
+        }
+      }
+    songs: {
+      1: {
+        id: 1,
+        albumId: 1,
+        name: "Satisfaction"
+      }
+      2: {
+        id: 2,
+        albumId: 2,
+        name: "Gimme Shelter"
+      }
+      3: {
+        id: 3,
+        albumId: 3,
+        "Flagrant Fowl"
+      }
+    }
+    ui: {
+      loading: true/false
     },
-    2: {
-      id: 2,
-      username: "redux",
-      band_name: "Re: Ducks"
+    errors: {
+      login: ["Invalid username/password combination"],
     }
+    session: { currentUserId: 2}
   }
-  albums: {
-    1: {
-      id: 1,
-      band_id: 1,
-      name: "Out of Our Heads"
-    }
-    2: {
-      id: 2,
-      band_id: 1,
-      name: "Let It Bleed"
-    },
-    3: {
-      id: 3,
-      band_id: 2,
-      name: "Unflappable"
-    }
-  }
-  songs: {
-    1: {
-      id: 1,
-      album_id: 1,
-      name: "Satisfaction"
-    }
-    2 :{
-      id: 2,
-      album_id: 2,
-      name: "Gimme Shelter"
-    }
-    3: {
-      id: 3,
-      album_id: 3,
-      "Flagrant Fowl"
-    }
-  }
-}
 ```
