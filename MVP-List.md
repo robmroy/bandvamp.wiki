@@ -15,7 +15,11 @@ Bandvamp, a Bandcamp clone, is a music application that allows allows users to u
   + Album page has image of album, and lists songs
 
 ### 4. Song Player (07/07/2019, 2 days)
++ is not interrupted by logging in
++ shows progress bar
 
-### 5. Artist/Album Search (07/09/2018, 2 days)
-  
+### 5. Search (07/09/2018, 2 days)
++ user can search for artists, albums, and songs
++ upon entering input, a limited-length drop-down appears
++ drop-down includes the option to view all search results
 
