@@ -6,11 +6,13 @@
           id: 1,
           username: "the_stones",
           bandName: "The Rolling Stones",
+          imageUrl: "./img/users/user_1.jpg"
         },
         2: {
           id: 2,
           username: "redux",
-          bandName: "Re: Ducks"
+          bandName: "Re: Ducks",
+          "./img/users/user_2.jpg"
         }
       }
       albums: {
