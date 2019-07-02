@@ -7,6 +7,6 @@ Welcome to the bandvamp wiki!
 + [MVP list](mvp-list)
 + [Schema](database-schema)
 + [Sample State](sample-state)
-+ [Routes](routes)
-
++ [Frontend Routes](frontend-routes)
++ [Backend Routes](backend-routes)
 
