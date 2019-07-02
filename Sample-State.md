@@ -12,7 +12,7 @@
           id: 2,
           username: "redux",
           bandName: "Re: Ducks",
-          "./img/users/user_2.jpg"
+          imageUrl: "./img/users/user_2.jpg"
         }
       }
       albums: {
