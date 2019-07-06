@@ -22,13 +22,14 @@
 | column name          | data type | details                        |
 |:---------------------|:---------:|:-------------------------------|
 | `id`                 | integer   | not null, primary key          |
-| `band_id`            | integer   | not null, indexed              |
-| `name`               | string    | not null, indexed, foreign key |
+| `band_id`            | integer   | not null, indexed, foreign key |
+| `name`               | string    | not null, indexed              |
 | `description`        | text      | not null                       |
 | `created_at`         | datetime  | not null                       |
 | `updated_at`         | datetime  | not null                       |
 
 + index on `band_id`
++ index on `name`
 
   
 ## `songs`
@@ -36,10 +37,11 @@
 |:------------------|:---------:|:-------------------------------|
 | `id`              | integer   | not null, primary key          |
 | `album_id`        | integer   | not null, indexed, foreign key |
-| `name`            | string    | not null, indexed, foreign key |             
+| `name`            | string    | not null, indexed              |             
 | `duration`        | datetime  | not null                       |
 | `description`     | text      | not null                       |
 | `created at`      | datetime  | not null                       |
 | `updated_at`      | datetime  | not null                       |
 
 + index on `album id`
++ index on `name`
