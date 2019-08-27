@@ -1,63 +1,60 @@
 ```js
-  {
+{
     entities: {
-      users: {
-        1: {
-          id: 1,
-          username: "the_stones",
-          bandName: "The Rolling Stones",
-          imageUrl: "./img/users/user_1.jpg"
+        bands: {
+            9: {
+                id: 9,
+                username: "polish_ambad",
+                band_name: "The Polish Ambassador",
+                band_description: "The Polish Ambassador is raising the bar for what it means to be...",
+                email: "thepolishambassador@gmail.com",
+                photoUrl: "...jpg",
+                bannerUrl: "...png",
+                albums: [
+                    {id: 17,
+                    name: "Pushing Through The Pavement",
+                    photoUrl: "...", songs: [...]},
+                    {id: 18, name: "Land  Of The Lush", ...}
+                    ],
+                background_color: "black"
+                }
+            },
+        users: {
+            16: {
+                id: 16,
+                username: "VocalVamp123",
+                user_description: "I love music and counting.",
+                band_name: null,
+                photoUrl: "...jpeg",
+                email: "the_count@gmail.com",
+                followed_bands: [{
+                    band_name: "Kimiko Ishizaka",
+                    id: 15,
+                    photoUrl: "..."},...],
+                purchased_albums: [{
+                    name: "Bach: Well​-​Tempered Clavier, Book 1",
+                    id: 24,
+                    band_id: 15,
+                    band_name: "Kimiko Ishizaka",
+                    photoUrl: "..."}]
+                }
+            },
+        albums: []
         },
-        2: {
-          id: 2,
-          username: "redux",
-          bandName: "Re: Ducks",
-          imageUrl: "./img/users/user_2.jpg"
-        }
-      }
-      albums: {
-        1: {
-          id: 1,
-          bandId: 1,
-          name: "Out of Our Heads",
-          imageUrl: "./img/albums/album_1.jpg"
-        }
-        2: {
-          id: 2,
-          bandId: 1,
-          name: "Let It Bleed",
-          imageUrl: "./img/albums/album_2.jpg"
-        },
-        3: {
-          id: 3,
-          bandId: 2,
-          name: "Unflappable",
-          imageUrl: "./img/albums/album_3.jpg"
-        }
-      }
-    songs: {
-      1: {
-        id: 1,
-        albumId: 1,
-        name: "Satisfaction"
-      }
-      2: {
-        id: 2,
-        albumId: 2,
-        name: "Gimme Shelter"
-      }
-      3: {
-        id: 3,
-        albumId: 3,
-        "Flagrant Fowl"
-      }
-    }
-    ui: {
-      loading: true/false
+    searchResults: [{
+        type: "album",
+        id: 11,
+        name: "...Plays Guitar",
+        band_name: "Gillicuddy",
+        band_id: 6,
+        description: null,
+        photoUrl: "..."}
+        ],
+    session: {
+        id: 16
     },
-    errors: {
-      login: ["Invalid username/password combination"],
+    ui: {
+        modal: null
     }
-    session: { currentUserId: 2}
-  }
+}
 ```
